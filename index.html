@@ -9,12 +9,12 @@
 </head>
 
 <body>
-  <header class="flex justify-between px-16 items-center h-12 shadow-lg  ">
+  <header class="flex md:justify-between justify-between px-2  md:px-16 items-center h-12 shadow-lg  ">
     <div class="flex">
       <img class="h-7" src="image/Logo.png" alt="">
       <h1 class="font-bold">logoipsum</h1>
     </div>
-    <nav>
+    <nav class="hidden md:block">
       <ul class="flex gap-11">
         <a class="text-[#5E3BEE]" href="">Home</a>
         <a class="text-[#1C1E53]" href="">Portfolio</a>
@@ -29,8 +29,8 @@
 
   </header>
   <main>
-    <section class="flex items-center pt-15 bg-[#F5FCFF]">
-      <div class="w-[500px] mx-auto mb-20">
+    <section class="md:flex items-center grid pt-15 bg-[#F5FCFF]">
+      <div class="md:w-[500px] w-[300px] mx-auto mb-20">
         <h1 class="text-[#282938]">Hey, I am John</h1>
         <h1 class="text-5xl">I create <span class="text-[#5E3BEE]">product design</span> and brand experience</h1>
         <p class="mt-5 text-[#1C1E53]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br> Suspendisse varius
@@ -45,9 +45,9 @@
       <h3>My Skills</h3>
       <h1 class="text-4xl text-[#282938] font-bold mt-4">My Expertise</h1>
     </div>
-    <div class="flex gap-20 pb-14 ml-14">
+    <div class="md:flex grid md:gap-20 gap-5 mt-20 pb-14 ml-14">
 
-      <div class="w-[250px] h-[250px] p-4 mt-20 bg-[#F5FCFF] ">
+      <div class="w-[250px] h-[250px] p-4  bg-[#F5FCFF] ">
         <div class="bg-white w-18 h-18 p-3 rounded-s-md">
           <img class="w-12 h-12" src="image/product-chain 1.png" alt="">
         </div>
@@ -55,7 +55,7 @@
         <p class="text-[#1C1E53] text-sm mt-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
           varius enim in eros elementum tristique.</p>
       </div>
-      <div class="w-[230px] h-[250px] p-4 mt-20 bg-[#F5FCFF]">
+      <div class="w-[230px] h-[250px] p-4  bg-[#F5FCFF]">
         <div class="bg-white w-18 h-18 p-3 rounded-s-md">
           <img class="w-12 h-12" src="image/tag 1.png" alt="">
         </div>
@@ -63,7 +63,7 @@
         <p class="text-[#1C1E53] text-sm mt-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
           varius enim in eros elementum tristique.</p>
       </div>
-      <div class="w-[230px] h-[250px] p-4 mt-20 bg-[#F5FCFF]">
+      <div class="w-[230px] h-[250px] p-4  bg-[#F5FCFF]">
         <div class="bg-white w-18 h-18 p-3 rounded-s-md">
           <img class="w-12 h-12" src="image/feather-pen 1.png" alt="">
         </div>
@@ -71,7 +71,7 @@
         <p class="text-[#1C1E53] text-sm mt-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
           varius enim in eros elementum tristique.</p>
       </div>
-      <div class="w-[230px] h-[250px] p-4 mt-20 bg-[#F5FCFF]">
+      <div class="w-[230px] h-[250px] p-4  bg-[#F5FCFF]">
         <div class="bg-white w-18 h-18 p-3 rounded-s-md">
           <img class="w-12 h-12" src="image/feather-pen 1 (1).png" alt="">
         </div>
@@ -80,13 +80,13 @@
           varius enim in eros elementum tristique.</p>
       </div>
     </div>
-    <div class="flex gap-44 items-center justify-center mt-5">
-      <div class="w-[400px] h-[400px] mr-4">
+    <div class="md:flex md:gap-44 grid items-center justify-center mt-5">
+      <div class="md:w-[400px] md:h-[400px] w-[250px] h-[200px] md:mr-4 ">
         <img src="image/About Me.png" alt="">
       </div>
-      <div class="w-lg  mt-56 ml-20">
+      <div class="md:w-lg w-[250px]  mt-56 md:ml-20 ">
         <h3 class="text-[#282938] ">About</h3>
-        <h1 class="font-bold text-3xl mt-4">About Me</h1>
+        <h1 class="font-bold text-3xl mt-2">About Me</h1>
         <p class="mt-4 text-[#1C1E53]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce varius faucibus
           massa sollicitudin amet augue. Nibh metus a semper purus mauris duis. Lorem eu neque, tristique quis duis.
           Nibh scelerisque ac adipiscing velit non nulla in amet pellentesque.</p>
@@ -94,7 +94,7 @@
           commodo vitae. Amet pellentesque sit pulvinar lorem mi a, euismod risus r.</p>
       </div>
     </div>
-    <div class=" flex justify-between px-10 mt-32">
+    <div class=" md:flex  md:justify-between  px-10 mt-32">
       <div>
         <h3 class="text-[#282938] text-sm">Recent Projects</h3>
         <h1 class="text-2xl font-bold">My Portfolio</h1>
@@ -104,7 +104,7 @@
             src="/image/Social icon (1).png" alt="">Visit My Dribbble</button>
       </div>
     </div>
-    <div class="mt-12 flex gap-18 ml-10">
+    <div class="mt-12 md:flex grid md:gap-18 gap-8 ml-10">
       <div class="w-[350px] shadow-lg">
         <div>
           <img class="w-[350px] h-[250px]" src="image/image2.png" alt="">
@@ -145,10 +145,10 @@
     <div class="bg-[#F5FCFF] mt-20">
       <div class="ml-10 pt-20">
         <h3 class="text-lg text-[#282938 font-bold]">Clients Feedback</h3>
-        <h1 class="text-4xl font-bold mt-3">Customer testimonials</h1>
+        <h1 class="md:text-4xl text-2xl font-bold mt-3">Customer testimonials</h1>
       </div>
-      <div class="flex gap-6 ml-10">
-        <div class="mt-20 w-[380px] h-[280px] border-2 border-green-700 rounded-md mb-5 p-5">
+      <div class="md:flex grid gap-6 ml-10">
+        <div class="mt-20 md:w-[380px] md:h-[280px] w-[300px] border-2 border-green-700 rounded-md mb-5 p-5">
           <div>
             <img src="image/Stars.png" alt="">
             <p class="mt-6">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
@@ -162,7 +162,7 @@
             </div>
           </div>
         </div>
-        <div class="mt-20 w-[380px] h-[280px] border-2 border-green-700 rounded-md mb-5 p-5">
+        <div class="mt-20 md:w-[380px] w-[300px] h-[280px] border-2 border-green-700 rounded-md mb-5 p-5">
           <div>
             <img src="image/Stars.png" alt="">
             <p class="mt-6">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
@@ -176,7 +176,7 @@
             </div>
           </div>
         </div>
-        <div class="mt-20 w-[380px] h-[280px] border-2 border-green-700 rounded-md mb-5 p-5">
+        <div class="mt-20 md:w-[380px] w-[300px] h-[280px] border-2 border-green-700 rounded-md mb-5 p-5">
           <div>
             <img src="image/Stars.png" alt="">
             <p class="mt-6">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
@@ -195,13 +195,13 @@
 
     <!-- <div>from section</div> -->
     <div class="py-20 ">
-      <div class="text-center">
+      <div class="text-center md:w-[400px] w-[280px] mx-auto">
         <h3 class="font-bold text-[#282938] mt-2">Get In Touch</h3>
         <h1 class="text-3xl font-bold">Contact me</h1>
         <p class="text-[#1C1E53] mt-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
       </div>
       <form class="w-6/12 mx-auto mt-10">
-        <div class="grid grid-cols-2 gap-5">
+        <div class="grid md:grid-cols-2 gap-5">
           <div> <label class="block" for="name">First name</label>
             <input class=" w-full rounded-md border border-[#5E3BEE]" type="text" name="" id="">
           </div>
@@ -220,7 +220,7 @@
         <div>
           <div class="mt-4">
             <label for="">Choose a topic</label>
-             <select class="w-full h-8 border  border-[#5E3BEE]" name="" id=""> 
+             <select class="w-full h-8 border rounded-md  border-[#5E3BEE]" name="" id=""> 
               <option value="" disabled selected>Select one</option>
               <option value="">web devoloper</option>
               <option value="">UX designer</option>
